@@ -79,7 +79,7 @@ This system requires both the identity check and the PAD check to pass. It measu
 
 The combined system accepts an attempt only when both checks are successful. An attack succeeds against the combined system only if it passes both the identity threshold and the PAD threshold.
 
-## Checkpoint 2 current ideas:
+## Checkpoint 2:
 
 ### 1) Testing FaceNet and FaceNet + MiniFASNetV2 against forgeries/deepfakes
 While this research project focuses on presentation attacks through spoofs and replays, it will look into AI-based face authentication's susceptibility to forgeries and deepfakes as well.
